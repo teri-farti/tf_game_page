@@ -1,4 +1,4 @@
-## tf_game — Official Website
+## tf_game - Official Website
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-2ea44f?style=flat&logo=githubpages&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti/tf_game_page)
