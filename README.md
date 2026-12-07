@@ -5,7 +5,7 @@
 ![Languages](https://img.shields.io/badge/RU%20%7C%20EN-0078D6?style=flat)
 ![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-239120?style=flat)
 
-The tf_game website is the official project portfolio of the independent studio **teri farti**.
+The tf_game website is the official project portfolio of the game studio **teri farti**.
 
 The platform provides an overview of released products, titles currently in development, and includes a set of interactive interface components such as 3D card transformations, neon‑style visual effects, a dynamic background, and bilingual support (RU/EN).
 
@@ -19,7 +19,7 @@ All interface elements are implemented using native web technologies without ext
 - Animated background rendered via Canvas
 - Interactive project cards with 3D tilt, glare, and dynamic lighting
 - Dual‑language support (Russian / English)
-- Animated logo (pulse, glitch, scan‑line effects)
+- Animated logo (pulse, scan‑line effects)
 - JSON‑based project configuration for simplified maintenance
 - Fully responsive layout for desktop and mobile devices
 
