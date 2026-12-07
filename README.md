@@ -1,9 +1,9 @@
 ## tf_game — Official Website
 
-[![Live Site](https://img.shields.io/website?url=https%3A%2F%2Fteri-farti.github.io%2Ftf_game_page%2F&style=flat&logo=githubpages&logoColor=white&label=Live%20Site)](https://teri-farti.github.io/tf_game_page/)
-[![GitHub last commit](https://img.shields.io/github/last-commit/teri-farti/tf_game_page?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti/tf_game_page)
-![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20EN-2ea44f?style=flat)
-![Dependencies](https://img.shields.io/badge/Dependencies-Zero-blue?style=flat)
+[![Live Site](https://img.shields.io/badge/Live%20Site-2ea44f?style=flat&logo=githubpages&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti/tf_game_page)
+![Languages](https://img.shields.io/badge/RU%20%7C%20EN-0078D6?style=flat)
+![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-239120?style=flat)
 
 The tf_game website is the official project portfolio of the independent studio **teri farti**.
 
@@ -55,22 +55,22 @@ The language toggle updates:
 
 If you want to support the development, here are my crypto addresses:
 
-![EVM](https://img.shields.io/badge/EVM-ETH%20%7C%20USDT%20%7C%20BNB%20%7C%20MATIC-627EEA?style=flat&logo=ethereum&logoColor=white)  
+![EVM](https://img.shields.io/badge/EVM%20(ETH%20%7C%20USDT%20%7C%20BNB%20%7C%20MATIC)-627EEA?style=flat&logo=ethereum&logoColor=white)  
 `0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF`
 
-![Solana](https://img.shields.io/badge/Solana-SOL-9945FF?style=flat&logo=solana&logoColor=white)  
+![Solana](https://img.shields.io/badge/Solana%20(SOL)-9945FF?style=flat&logo=solana&logoColor=white)  
 `3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq`
 
-![TON](https://img.shields.io/badge/TON-The%20Open%20Network-0098EA?style=flat&logo=ton&logoColor=white)  
+![TON](https://img.shields.io/badge/TON-0098EA?style=flat&logo=ton&logoColor=white)  
 `UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ`
 
-![TRON](https://img.shields.io/badge/TRON-TRC20-EF0027?style=flat&logo=tron&logoColor=white)  
+![TRON](https://img.shields.io/badge/TRON%20(TRC20)-EF0027?style=flat&logo=tron&logoColor=white)  
 `TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ`
 
-![Stellar](https://img.shields.io/badge/Stellar-XLM-000000?style=flat&logo=stellar&logoColor=white)  
+![Stellar](https://img.shields.io/badge/Stellar%20(XLM)-000000?style=flat&logo=stellar&logoColor=white)  
 `GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ`
 
-![Bitcoin](https://img.shields.io/badge/Bitcoin-BTC-F7931A?style=flat&logo=bitcoin&logoColor=white)  
+![Bitcoin](https://img.shields.io/badge/Bitcoin%20(BTC)-F7931A?style=flat&logo=bitcoin&logoColor=white)  
 `bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq`
 
 ---
@@ -79,5 +79,5 @@ If you want to support the development, here are my crypto addresses:
 
 **teri-farti — tf_game**
 
-[![Website](https://img.shields.io/badge/Website-tf__game-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
-[![GitHub](https://img.shields.io/badge/GitHub-teri--farti-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
+[![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
