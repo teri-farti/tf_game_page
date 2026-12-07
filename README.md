@@ -1,10 +1,10 @@
 ## tf_game — Official Website
 
-[![Website](https://shields.io)](https://github.io)
+![Website](https://shields.io)
 ![Languages](https://shields.io)
 ![Zero Dependencies](https://shields.io)
 ![Responsive](https://shields.io)
-[![GitHub Stars](https://shields.io)](https://github.com)
+![GitHub Stars](https://shields.io)
 ![Last Commit](https://shields.io)
 
 The tf_game website is the official project portfolio of the independent studio teri farti.
@@ -88,7 +88,7 @@ If you want to support the development, here are my crypto addresses:
 
 teri-farti — tf_game
 
-[![Website](https://shields.io)](https://github.io)
-[![GitHub Followers](https://shields.io)](https://github.com)
-[![Discord](https://shields.io)](https://discord.gg)
-[![TikTok](https://shields.io)](https://tiktok.com_)
+![Website](https://shields.io)
+![GitHub Followers](https://shields.io)
+![Discord](https://shields.io)
+![TikTok](https://shields.io)
