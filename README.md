@@ -55,22 +55,22 @@ The language toggle updates:
 
 If you want to support the development, here are my crypto addresses:
 
-### 🌐 EVM (ETH / USDT / BNB / MATIC)
+![EVM](https://img.shields.io/badge/EVM-ETH%20%7C%20USDT%20%7C%20BNB%20%7C%20MATIC-627EEA?style=flat&logo=ethereum&logoColor=white)  
 `0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF`
 
-### ⚡️ Solana
+![Solana](https://img.shields.io/badge/Solana-SOL-9945FF?style=flat&logo=solana&logoColor=white)  
 `3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq`
 
-### 🔵 TON
+![TON](https://img.shields.io/badge/TON-The%20Open%20Network-0098EA?style=flat&logo=ton&logoColor=white)  
 `UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ`
 
-### 🔺 TRON (TRC20)
+![TRON](https://img.shields.io/badge/TRON-TRC20-EF0027?style=flat&logo=tron&logoColor=white)  
 `TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ`
 
-### ⭐️ Stellar (XLM)
+![Stellar](https://img.shields.io/badge/Stellar-XLM-000000?style=flat&logo=stellar&logoColor=white)  
 `GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ`
 
-### ₿ Bitcoin
+![Bitcoin](https://img.shields.io/badge/Bitcoin-BTC-F7931A?style=flat&logo=bitcoin&logoColor=white)  
 `bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq`
 
 ---
