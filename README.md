@@ -1,9 +1,9 @@
 ## tf_game — Official Website
 
-[![Live Site](https://img.shields.io/website?url=https%3A%2F%2Fteri-farti.github.io%2Ftf_game_page%2F&style=for-the-badge&logo=githubpages&logoColor=white&label=Live%20Site&up_color=00f0ff&up_message=online)](https://teri-farti.github.io/tf_game_page/)
-[![GitHub last commit](https://img.shields.io/github/last-commit/teri-farti/tf_game_page?style=for-the-badge&logo=github&color=8a2be2)](https://github.com/teri-farti/tf_game_page)
-[![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20EN-ff007f?style=for-the-badge)](#)
-[![Dependencies](https://img.shields.io/badge/Dependencies-Zero-00e676?style=for-the-badge)](#)
+[![Live Site](https://img.shields.io/website?url=https%3A%2F%2Fteri-farti.github.io%2Ftf_game_page%2F&style=flat&logo=githubpages&logoColor=white&label=Live%20Site)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub last commit](https://img.shields.io/github/last-commit/teri-farti/tf_game_page?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti/tf_game_page)
+![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20EN-2ea44f?style=flat)
+![Dependencies](https://img.shields.io/badge/Dependencies-Zero-blue?style=flat)
 
 The tf_game website is the official project portfolio of the independent studio **teri farti**.
 
@@ -27,10 +27,10 @@ All interface elements are implemented using native web technologies without ext
 
 ## Technologies Used
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
 
 - **HTML5**
 - **CSS3** (animations, effects, 3D transforms)
@@ -79,5 +79,5 @@ If you want to support the development, here are my crypto addresses:
 
 **teri-farti — tf_game**
 
-[![Website](https://img.shields.io/badge/Website-tf__game-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=black)](https://teri-farti.github.io/tf_game_page/)
-[![GitHub](https://img.shields.io/badge/GitHub-teri--farti-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/teri-farti)
+[![Website](https://img.shields.io/badge/Website-tf__game-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub](https://img.shields.io/badge/GitHub-teri--farti-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
