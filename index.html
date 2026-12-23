@@ -586,7 +586,7 @@
       linkLabel.href = p.url;
       linkLabel.target = '_blank';
       linkLabel.rel = 'noopener noreferrer';
-      linkLabel.textContent = currentLang === 'ru' ? 'Открыть ↗' : 'Open ↗';
+      linkLabel.textContent = currentLang === 'ru' ? 'Открыть' : 'Open';
       linkLabel.addEventListener('click', e => e.stopPropagation());
       footer.appendChild(linkLabel);
 
