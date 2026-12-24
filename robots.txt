@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teri-farti.github.io/tf_game_page/sitemap.xml
