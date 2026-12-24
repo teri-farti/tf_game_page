@@ -2,8 +2,59 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <title>tf_game — teri farti</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tf_game — игровая студия и проекты teri farti</title>
+  <meta name="description" content="Портфолио игровой студии tf_game (teri farti): игры на Unity, Godot, Unreal Engine, Roblox и софт с открытым исходным кодом на Rust, Go, C++20 и Python." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://teri-farti.github.io/tf_game_page/" />
+
+  <!-- Вставьте сюда метатеги подтверждения из Google Search Console и Яндекс Вебмастера -->
+  <!-- <meta name="google-site-verification" content="ВАШ_КОД_GOOGLE" /> -->
+  <!-- <meta name="yandex-verification" content="ВАШ_КОД_ЯНДЕКС" /> -->
+
+  <!-- Open Graph для соцсетей и мессенджеров -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://teri-farti.github.io/tf_game_page/" />
+  <meta property="og:title" content="tf_game — teri farti" />
+  <meta property="og:description" content="Игры и open-source проекты студии tf_game (teri farti): Kitay-Gorod, World Desktop, noct, Rock 2, Roclicker и другие." />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Микроразметка Schema.org для поисковиков -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "tf_game",
+        "alternateName": "teri farti",
+        "url": "https://teri-farti.github.io/tf_game_page/",
+        "sameAs": [
+          "https://github.com/teri-farti"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Проекты и репозитории teri farti (tf_game)",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Rock 2", "url": "https://www.roblox.com/games/12052844939/Rock-2" },
+          { "@type": "ListItem", "position": 2, "name": "Kitay-Gorod", "url": "https://github.com/teri-farti/Kitay-Gorod" },
+          { "@type": "ListItem", "position": 3, "name": "Infernal Eclipse of Ragnarok Pantheon", "url": "https://github.com/teri-farti/Infernal_Eclipse_of_Ragnarok_Pantheon" },
+          { "@type": "ListItem", "position": 4, "name": "World Desktop", "url": "https://github.com/teri-farti/World_Desktop" },
+          { "@type": "ListItem", "position": 5, "name": "noct", "url": "https://github.com/teri-farti/noct-Messenger" },
+          { "@type": "ListItem", "position": 6, "name": "Knights Adventure", "url": "https://github.com/teri-farti/Knights-Adventure" },
+          { "@type": "ListItem", "position": 7, "name": "Win-AI", "url": "https://github.com/teri-farti/Win-AI" },
+          { "@type": "ListItem", "position": 8, "name": "Roclicker", "url": "https://github.com/teri-farti/Roclicker" },
+          { "@type": "ListItem", "position": 9, "name": "Rurails", "url": "https://www.roblox.com/games/75300993614946/unnamed" },
+          { "@type": "ListItem", "position": 10, "name": "Void Filler", "url": "https://github.com/teri-farti/void_filler" },
+          { "@type": "ListItem", "position": 11, "name": "The Water Tycoon", "url": "https://github.com/teri-farti/The_Water_Tycoon" },
+          { "@type": "ListItem", "position": 12, "name": "Memory", "url": "https://github.com/teri-farti/Memory" }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -92,110 +143,92 @@
       gap: 26px;
     }
 
-#logo {
-  position: relative;
-  display: inline-block;
-  font-size: 3.6rem;
-  letter-spacing: 6px;
-  text-transform: lowercase;
-  cursor: default;
-  user-select: none;
-  color: var(--text);
-  transition: transform .2s ease;
-  perspective: 800px;
-}
+    #logo {
+      position: relative;
+      display: inline-block;
+      font-size: 3.6rem;
+      letter-spacing: 6px;
+      text-transform: lowercase;
+      cursor: default;
+      user-select: none;
+      color: var(--text);
+      transition: transform .2s ease;
+      perspective: 800px;
+      animation: logoPulse 4s ease-in-out infinite;
+    }
 
+    #logo span {
+      color: var(--accent);
+      text-shadow:
+        0 0 12px rgba(108,204,255,0.8),
+        0 0 24px rgba(108,204,255,0.5),
+        0 0 48px rgba(108,204,255,0.3);
+    }
 
-#logo span {
-  color: var(--accent);
-  text-shadow:
-    0 0 12px rgba(108,204,255,0.8),
-    0 0 24px rgba(108,204,255,0.5),
-    0 0 48px rgba(108,204,255,0.3);
-}
+    @keyframes logoPulse {
+      0%, 100% { text-shadow: 0 0 12px rgba(108,204,255,0.4); }
+      50% { text-shadow: 0 0 24px rgba(108,204,255,0.9); }
+    }
 
+    .logo-glow {
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 240%;
+      height: 100%;
+      background: linear-gradient(115deg, rgba(255,255,255,0.25), rgba(255,255,255,0));
+      transform: skewX(-20deg);
+      opacity: 0;
+      pointer-events: none;
+    }
 
-#logo {
-  animation: logoPulse 4s ease-in-out infinite;
-}
+    #logo:hover .logo-glow { animation: logoShine 1.4s ease; }
 
-@keyframes logoPulse {
-  0%, 100% { text-shadow: 0 0 12px rgba(108,204,255,0.4); }
-  50% { text-shadow: 0 0 24px rgba(108,204,255,0.9); }
-}
+    @keyframes logoShine {
+      0% { left: -120%; opacity: 0; }
+      40% { opacity: 1; }
+      100% { left: 120%; opacity: 0; }
+    }
 
+    .logo-glitch {
+      position: absolute;
+      inset: 0;
+      color: var(--accent);
+      mix-blend-mode: screen;
+      opacity: 0;
+      pointer-events: none;
+    }
 
-.logo-glow {
-  position: absolute;
-  top: 0;
-  left: -120%;
-  width: 240%;
-  height: 100%;
-  background: linear-gradient(115deg, rgba(255,255,255,0.25), rgba(255,255,255,0));
-  transform: skewX(-20deg);
-  opacity: 0;
-  pointer-events: none;
-}
+    #logo:hover .logo-glitch { animation: glitchAnim 0.35s steps(2) 1; }
 
-#logo:hover .logo-glow {
-  animation: logoShine 1.4s ease;
-}
+    @keyframes glitchAnim {
+      0% { transform: translate(0,0); opacity: 0.4; }
+      20% { transform: translate(-2px,2px); opacity: 0.7; }
+      40% { transform: translate(2px,-2px); opacity: 0.5; }
+      60% { transform: translate(-1px,1px); opacity: 0.7; }
+      80% { transform: translate(1px,-1px); opacity: 0.4; }
+      100% { transform: translate(0,0); opacity: 0; }
+    }
 
-@keyframes logoShine {
-  0% { left: -120%; opacity: 0; }
-  40% { opacity: 1; }
-  100% { left: 120%; opacity: 0; }
-}
+    .logo-scan {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      top: -10px;
+      opacity: 0;
+    }
 
+    #logo:hover .logo-scan { animation: scanMove 1.2s ease; }
 
-.logo-glitch {
-  position: absolute;
-  inset: 0;
-  color: var(--accent);
-  mix-blend-mode: screen;
-  opacity: 0;
-  pointer-events: none;
-}
+    @keyframes scanMove {
+      0% { top: -10px; opacity: 0; }
+      20% { opacity: 1; }
+      100% { top: 100%; opacity: 0; }
+    }
 
-#logo:hover .logo-glitch {
-  animation: glitchAnim 0.35s steps(2) 1;
-}
-
-@keyframes glitchAnim {
-  0% { transform: translate(0,0); opacity: 0.4; }
-  20% { transform: translate(-2px,2px); opacity: 0.7; }
-  40% { transform: translate(2px,-2px); opacity: 0.5; }
-  60% { transform: translate(-1px,1px); opacity: 0.7; }
-  80% { transform: translate(1px,-1px); opacity: 0.4; }
-  100% { transform: translate(0,0); opacity: 0; }
-}
-
-
-.logo-scan {
-  position: absolute;
-  left: 0;
-  width: 100%;
-  height: 4px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  top: -10px;
-  opacity: 0;
-}
-
-#logo:hover .logo-scan {
-  animation: scanMove 1.2s ease;
-}
-
-@keyframes scanMove {
-  0% { top: -10px; opacity: 0; }
-  20% { opacity: 1; }
-  100% { top: 100%; opacity: 0; }
-}
-
-
-#logo:hover {
-  transform: rotateX(8deg) rotateY(-8deg) scale(1.06);
-}
-
+    #logo:hover { transform: rotateX(8deg) rotateY(-8deg) scale(1.06); }
 
     .cardLight {
       position: absolute;
@@ -212,7 +245,6 @@
       z-index: 1;
     }
 
-
     .cardGlare {
       position: absolute;
       inset: -40%;
@@ -225,12 +257,9 @@
       z-index: 2;
     }
 
-
     .card {
       background:
-        radial-gradient(circle at 50% 0%,
-          rgba(108,204,255,0.12),
-          transparent 60%),
+        radial-gradient(circle at 50% 0%, rgba(108,204,255,0.12), transparent 60%),
         linear-gradient(180deg, #111, #070707);
       border: none;
       padding: 26px;
@@ -248,29 +277,7 @@
       will-change: transform, box-shadow;
     }
 
-    .card.no-link {
-      cursor: default;
-    }
-
-
-
-.particle {
-  position: absolute;
-  width: 4px;
-  height: 4px;
-  background: var(--accent);
-  border-radius: 50%;
-  opacity: 0;
-  filter: blur(2px);
-  animation: particleFloat linear infinite;
-}
-
-@keyframes particleFloat {
-  0% { transform: translate(0,0); opacity: 0; }
-  10% { opacity: 1; }
-  90% { opacity: 1; }
-  100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
-}
+    .card.no-link { cursor: default; }
 
     .card:hover {
       box-shadow: 0 30px 80px rgba(0,0,0,.75);
@@ -278,6 +285,7 @@
     }
 
     .card h3 { margin-top: 0; }
+    .card h3 a { color: inherit; }
 
     .card p {
       opacity: 0;
@@ -295,27 +303,6 @@
       opacity: 1;
       transform: translateY(0);
     }
-#logoNoise {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  mix-blend-mode: overlay;
-  opacity: 0.25;
-  background-image: repeating-linear-gradient(
-    0deg,
-    rgba(255,255,255,0.05) 0px,
-    rgba(255,255,255,0.05) 1px,
-    transparent 1px,
-    transparent 2px
-  );
-  animation: noiseShift 0.8s steps(2) infinite;
-}
-
-@keyframes noiseShift {
-  0% { transform: translateY(0); }
-  100% { transform: translateY(-4px); }
-}
-
 
     .card-footer {
       display: flex;
@@ -340,9 +327,7 @@
       transition: color .2s ease;
     }
 
-    .card:hover .card-link {
-      color: var(--accent);
-    }
+    .card:hover .card-link { color: var(--accent); }
 
     footer {
       padding: 50px 40px;
@@ -366,251 +351,213 @@
 <div class="lang" onclick="toggleLang()">RU / EN</div>
 
 <header>
-<h1 id="logo">
-  tf_<span>game</span>
-  <div class="logo-glow"></div>
-  <div class="logo-scan"></div>
-  <div class="logo-glitch"></div>
-</h1>
-
-
-
-  <p data-ru="Студия teri farti"
-     data-en="Studio teri farti">
-     Игровая студия <b>teri farti</b>
+  <h1 id="logo">
+    tf_<span>game</span>
+    <div class="logo-glow"></div>
+    <div class="logo-scan"></div>
+    <div class="logo-glitch"></div>
+  </h1>
+  <p data-ru="Игровая студия teri farti" data-en="Game studio teri farti">
+    Игровая студия <b>teri farti</b>
   </p>
 </header>
 
-<section>
-  <h2 data-ru="Релизы" data-en="Released">Релизы</h2>
-  <div class="grid" id="releasedGrid"></div>
-</section>
+<main>
+  <section>
+    <h2 data-ru="Релизы" data-en="Released">Релизы</h2>
+    <div class="grid" id="releasedGrid">
 
-<section>
-  <h2 data-ru="В разработке" data-en="In development">В разработке</h2>
-  <div class="grid" id="devGrid"></div>
-</section>
+      <article class="card" data-url="https://www.roblox.com/games/12052844939/Rock-2">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://www.roblox.com/games/12052844939/Rock-2" target="_blank" rel="noopener">Rock 2</a></h3>
+        <p data-ru="3D Action RPG в Roblox: паркур, сюжет, транспорт и 3D UI." data-en="Roblox 3D Action RPG with parkour, story, vehicles, and 3D UI.">3D Action RPG в Roblox: паркур, сюжет, транспорт и 3D UI.</p>
+        <div class="card-footer">
+          <span class="tag">Roblox</span>
+          <a class="card-link" href="https://www.roblox.com/games/12052844939/Rock-2" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Kitay-Gorod">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Kitay-Gorod" target="_blank" rel="noopener">Kitay-Gorod</a></h3>
+        <p data-ru="Быстрый 3D-раннер про курьера в стилизованном Китай-городе." data-en="Fast-paced 3D courier runner in a stylized Kitay-Gorod.">Быстрый 3D-раннер про курьера в стилизованном Китай-городе.</p>
+        <div class="card-footer">
+          <span class="tag">Unity</span>
+          <a class="card-link" href="https://github.com/teri-farti/Kitay-Gorod" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Infernal_Eclipse_of_Ragnarok_Pantheon">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Infernal_Eclipse_of_Ragnarok_Pantheon" target="_blank" rel="noopener">Infernal Eclipse of Ragnarok Pantheon</a></h3>
+        <p data-ru="Мега-сборка Terraria: Calamity, Thorium, Fargo's и 4 своих мода." data-en="Terraria mega-modpack uniting Calamity, Thorium, Fargo's &amp; 4 custom mods.">Мега-сборка Terraria: Calamity, Thorium, Fargo's и 4 своих мода.</p>
+        <div class="card-footer">
+          <span class="tag">.NET</span>
+          <a class="card-link" href="https://github.com/teri-farti/Infernal_Eclipse_of_Ragnarok_Pantheon" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/World_Desktop">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/World_Desktop" target="_blank" rel="noopener">World Desktop</a></h3>
+        <p data-ru="Кроссплатформенный удалённый рабочий стол и стриминг с низкой задержкой." data-en="Cross-platform, ultra-low-latency remote desktop and game streaming.">Кроссплатформенный удалённый рабочий стол и стриминг с низкой задержкой.</p>
+        <div class="card-footer">
+          <span class="tag">Rust</span>
+          <a class="card-link" href="https://github.com/teri-farti/World_Desktop" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/noct-Messenger">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/noct-Messenger" target="_blank" rel="noopener">noct</a></h3>
+        <p data-ru="Постквантовый мессенджер с обходом DPI и правдоподобным отрицанием." data-en="Post-quantum messenger with DPI bypass and plausible deniability.">Постквантовый мессенджер с обходом DPI и правдоподобным отрицанием.</p>
+        <div class="card-footer">
+          <span class="tag">Go</span>
+          <a class="card-link" href="https://github.com/teri-farti/noct-Messenger" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Knights-Adventure">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Knights-Adventure" target="_blank" rel="noopener">Knights Adventure</a></h3>
+        <p data-ru="2D RPG: процедурный мир, мультиплеер." data-en="2D RPG: procedural world, multiplayer.">2D RPG: процедурный мир, мультиплеер.</p>
+        <div class="card-footer">
+          <span class="tag">Python</span>
+          <a class="card-link" href="https://github.com/teri-farti/Knights-Adventure" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Win-AI">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Win-AI" target="_blank" rel="noopener">Win‑AI</a></h3>
+        <p data-ru="Windows-клиент для Gemini AI." data-en="Minimalistic Windows client for Gemini AI.">Windows-клиент для Gemini AI.</p>
+        <div class="card-footer">
+          <span class="tag">Python / PyQt5</span>
+          <a class="card-link" href="https://github.com/teri-farti/Win-AI" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Roclicker">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Roclicker" target="_blank" rel="noopener">Roclicker</a></h3>
+        <p data-ru="Инкрементальная игра с деградацией." data-en="Incremental game with degradation.">Инкрементальная игра с деградацией.</p>
+        <div class="card-footer">
+          <span class="tag">Godot</span>
+          <a class="card-link" href="https://github.com/teri-farti/Roclicker" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://www.roblox.com/games/75300993614946/unnamed">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://www.roblox.com/games/75300993614946/unnamed" target="_blank" rel="noopener">Rurails</a></h3>
+        <p data-ru="Выживание: ядерная зима, поезд, ресурсы, побег в Африку." data-en="Survival: nuclear winter, train, resources, escape to Africa.">Выживание: ядерная зима, поезд, ресурсы, побег в Африку.</p>
+        <div class="card-footer">
+          <span class="tag">Roblox</span>
+          <a class="card-link" href="https://www.roblox.com/games/75300993614946/unnamed" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/void_filler">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/void_filler" target="_blank" rel="noopener">Void Filler</a></h3>
+        <p data-ru="Пустота, бедрок, механизмы, боссы." data-en="Void, bedrock, mechanisms, bosses.">Пустота, бедрок, механизмы, боссы.</p>
+        <div class="card-footer">
+          <span class="tag">Java</span>
+          <a class="card-link" href="https://github.com/teri-farti/void_filler" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/The_Water_Tycoon">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/The_Water_Tycoon" target="_blank" rel="noopener">The Water Tycoon</a></h3>
+        <p data-ru="Тайкон про добычу и очистку воды." data-en="Tycoon about extracting and purifying water.">Тайкон про добычу и очистку воды.</p>
+        <div class="card-footer">
+          <span class="tag">Minecraft</span>
+          <a class="card-link" href="https://github.com/teri-farti/The_Water_Tycoon" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+      <article class="card" data-url="https://github.com/teri-farti/Memory">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3><a href="https://github.com/teri-farti/Memory" target="_blank" rel="noopener">Memory</a></h3>
+        <p data-ru="Небольшая атмосферная игра на поиск пар." data-en="A small atmospheric memory game.">Небольшая атмосферная игра на поиск пар.</p>
+        <div class="card-footer">
+          <span class="tag">Godot</span>
+          <a class="card-link" href="https://github.com/teri-farti/Memory" target="_blank" rel="noopener" data-ru="Открыть" data-en="Open">Открыть</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2 data-ru="В разработке" data-en="In development">В разработке</h2>
+    <div class="grid" id="devGrid">
+
+      <article class="card no-link">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3>The mertvogorodok</h3>
+        <p data-ru="Мультиплеерный survival horror с честным видом от первого лица." data-en="Multiplayer survival horror with true first-person perspective.">Мультиплеерный survival horror с честным видом от первого лица.</p>
+        <div class="card-footer"><span class="tag">Unreal Engine</span></div>
+      </article>
+
+      <article class="card no-link">
+        <div class="cardLight"></div><div class="cardGlare"></div>
+        <h3>The Random World</h3>
+        <p data-ru="Процедурная 3D-песочница и симулятор бога на движке C++20." data-en="Procedural 3D sandbox and god simulator on a custom C++20 engine.">Процедурная 3D-песочница и симулятор бога на движке C++20.</p>
+        <div class="card-footer"><span class="tag">C++20</span></div>
+      </article>
+
+    </div>
+  </section>
+</main>
 
 <footer>
   <p>© teri farti · tf_game</p>
-  <p><a href="https://github.com/teri-farti">GitHub</a></p>
+  <p><a href="https://github.com/teri-farti" rel="me noopener">GitHub (teri-farti)</a></p>
 </footer>
 
 <script>
-
   const c = document.getElementById('bg');
   const ctx = c.getContext('2d');
   let w, h, t = 0;
 
-  function resize(){ w = c.width = innerWidth; h = c.height = innerHeight; }
-  window.addEventListener('resize', resize); resize();
+  function resize() { w = c.width = innerWidth; h = c.height = innerHeight; }
+  window.addEventListener('resize', resize);
+  resize();
 
-  function loop(){
-    ctx.clearRect(0,0,w,h);
-    for(let i=0;i<120;i++){
-      const x = (Math.sin(t*0.0003+i)*.5+.5)*w;
-      const y = (Math.cos(t*0.0004+i)*.5+.5)*h;
+  function loop() {
+    ctx.clearRect(0, 0, w, h);
+    for (let i = 0; i < 120; i++) {
+      const x = (Math.sin(t * 0.0003 + i) * .5 + .5) * w;
+      const y = (Math.cos(t * 0.0004 + i) * .5 + .5) * h;
       ctx.fillStyle = 'rgba(120,180,255,.03)';
-      ctx.fillRect(x,y,2,2);
+      ctx.fillRect(x, y, 2, 2);
     }
-    t+=16; requestAnimationFrame(loop);
+    t += 16;
+    requestAnimationFrame(loop);
   }
   loop();
 
-  const projects = {
-    released: [
-      {
-        name: { ru: "Rock 2", en: "Rock 2" },
-        desc: {
-          ru: "3D Action RPG в Roblox: паркур, сюжет, транспорт и 3D UI.",
-          en: "Roblox 3D Action RPG with parkour, story, vehicles, and 3D UI."
-        },
-        tag: "Roblox",
-        url: "https://www.roblox.com/games/12052844939/Rock-2"
-      },
-      {
-        name: { ru: "Kitay-Gorod", en: "Kitay-Gorod" },
-        desc: {
-          ru: "Быстрый 3D-раннер про курьера в стилизованном Китай-городе.",
-          en: "Fast-paced 3D courier runner in a stylized Kitay-Gorod."
-        },
-        tag: "Unity",
-        url: "https://github.com/teri-farti/Kitay-Gorod"
-      },
-      {
-        name: { ru: "Infernal Eclipse of Ragnarok Pantheon", en: "Infernal Eclipse of Ragnarok Pantheon" },
-        desc: {
-          ru: "Мега-сборка Terraria: Calamity, Thorium, Fargo's и 4 своих мода.",
-          en: "Terraria mega-modpack uniting Calamity, Thorium, Fargo's & 4 custom mods."
-        },
-        tag: ".NET",
-        url: "https://github.com/teri-farti/Infernal_Eclipse_of_Ragnarok_Pantheon"
-      },
-      {
-        name: { ru: "World Desktop", en: "World Desktop" },
-        desc: {
-          ru: "Кроссплатформенный удалённый рабочий стол и стриминг с низкой задержкой.",
-          en: "Cross-platform, ultra-low-latency remote desktop and game streaming."
-        },
-        tag: "Rust",
-        url: "https://github.com/teri-farti/World_Desktop"
-      },
-      {
-        name: { ru: "noct", en: "noct" },
-        desc: {
-          ru: "Постквантовый мессенджер с обходом DPI и правдоподобным отрицанием.",
-          en: "Post-quantum messenger with DPI bypass and plausible deniability."
-        },
-        tag: "Go",
-        url: "https://github.com/teri-farti/noct-Messenger"
-      },
-      {
-        name: { ru: "Knights Adventure", en: "Knights Adventure" },
-        desc: {
-          ru: "2D RPG: процедурный мир, мультиплеер.",
-          en: "2D RPG: procedural world, multiplayer."
-        },
-        tag: "Python",
-        url: "https://github.com/teri-farti/Knights-Adventure"
-      },
-      {
-        name: { ru: "Win‑AI", en: "Win‑AI" },
-        desc: {
-          ru: "Windows-клиент для Gemini AI.",
-          en: "Minimalistic Windows client for Gemini AI."
-        },
-        tag: "Python / PyQt5",
-        url: "https://github.com/teri-farti/Win-AI"
-      },
-      {
-        name: { ru: "Roclicker", en: "Roclicker" },
-        desc: {
-          ru: "Инкрементальная игра с деградацией.",
-          en: "Incremental game with degradation."
-        },
-        tag: "Godot",
-        url: "https://github.com/teri-farti/Roclicker"
-      },
-      {
-        name: { ru: "Rurails", en: "Rurails" },
-        desc: {
-          ru: "Выживание: ядерная зима, поезд, ресурсы, побег в Африку.",
-          en: "Survival: nuclear winter, train, resources, escape to Africa."
-        },
-        tag: "Roblox",
-        url: "https://www.roblox.com/games/75300993614946/unnamed"
-      },
-      {
-        name: { ru: "Void Filler", en: "Void Filler" },
-        desc: {
-          ru: "Пустота, бедрок, механизмы, боссы.",
-          en: "Void, bedrock, mechanisms, bosses."
-        },
-        tag: "Java",
-        url: "https://github.com/teri-farti/void_filler"
-      },
-      {
-        name: { ru: "The Water Tycoon", en: "The Water Tycoon" },
-        desc: {
-          ru: "Тайкон про добычу и очистку воды.",
-          en: "Tycoon about extracting and purifying water."
-        },
-        tag: "Minecraft",
-        url: "https://github.com/teri-farti/The_Water_Tycoon"
-      },
-      {
-        name: { ru: "Memory", en: "Memory" },
-        desc: {
-          ru: "Небольшая атмосферная игра на поиск пар.",
-          en: "A small atmospheric memory game."
-        },
-        tag: "Godot",
-        url: "https://github.com/teri-farti/Memory"
-      }
-    ],
-    development: [
-      {
-        name: { ru: "The mertvogorodok", en: "The mertvogorodok" },
-        desc: {
-          ru: "Мультиплеерный survival horror с честным видом от первого лица.",
-          en: "Multiplayer survival horror with true first-person perspective."
-        },
-        tag: "Unreal Engine",
-        url: ""
-      },
-      {
-        name: { ru: "The Random World", en: "The Random World" },
-        desc: {
-          ru: "Процедурная 3D-песочница и симулятор бога на движке C++20.",
-          en: "Procedural 3D sandbox and god simulator on a custom C++20 engine."
-        },
-        tag: "C++20",
-        url: ""
-      }
-    ]
-  };
+  document.querySelectorAll('.card').forEach(div => {
+    const glare = div.querySelector('.cardGlare');
+    const url = div.dataset.url;
 
-  let currentLang = 'ru';
-
-  function createCard(p){
-    const div = document.createElement('div');
-    div.className = p.url ? 'card' : 'card no-link';
-
-    const light = document.createElement('div');
-    light.className = 'cardLight';
-    div.appendChild(light);
-
-    const glare = document.createElement('div');
-    glare.className = 'cardGlare';
-    div.appendChild(glare);
-
-    const title = document.createElement('h3');
-    title.textContent = p.name[currentLang];
-    div.appendChild(title);
-
-    const desc = document.createElement('p');
-    desc.textContent = p.desc[currentLang];
-    div.appendChild(desc);
-
-    const footer = document.createElement('div');
-    footer.className = 'card-footer';
-
-    const tag = document.createElement('span');
-    tag.className = 'tag';
-    tag.textContent = p.tag;
-    footer.appendChild(tag);
-
-    if (p.url) {
-      const linkLabel = document.createElement('a');
-      linkLabel.className = 'card-link';
-      linkLabel.href = p.url;
-      linkLabel.target = '_blank';
-      linkLabel.rel = 'noopener noreferrer';
-      linkLabel.textContent = currentLang === 'ru' ? 'Открыть' : 'Open';
-      linkLabel.addEventListener('click', e => e.stopPropagation());
-      footer.appendChild(linkLabel);
-
-      div.addEventListener('click', () => {
-        window.open(p.url, '_blank', 'noopener,noreferrer');
+    if (url) {
+      div.addEventListener('click', e => {
+        if (e.target.closest('a')) return;
+        window.open(url, '_blank', 'noopener,noreferrer');
       });
     }
-
-    div.appendChild(footer);
 
     div.addEventListener('mousemove', e => {
       const r = div.getBoundingClientRect();
       const x = (e.clientX - r.left) / r.width - 0.5;
       const y = (e.clientY - r.top) / r.height - 0.5;
 
-      const tiltX = -y * 12;
-      const tiltY = x * 12;
-
-      div.style.transform =
-        `rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px)`;
-
+      div.style.transform = `rotateX(${-y * 12}deg) rotateY(${x * 12}deg) translateY(-6px)`;
       const glareX = (x + 0.5) * 60 - 30;
-      glare.style.transform =
-        `translateX(${glareX}%) rotate(12deg)`;
+      glare.style.transform = `translateX(${glareX}%) rotate(12deg)`;
       glare.style.opacity = 0.45;
     });
 
@@ -618,105 +565,54 @@
       div.style.transform = 'translateY(0)';
       glare.style.opacity = 0;
     });
+  });
 
-    return div;
-  }
-
-  function renderProjects(){
-    const releasedGrid = document.getElementById('releasedGrid');
-    const devGrid = document.getElementById('devGrid');
-    releasedGrid.innerHTML = '';
-    devGrid.innerHTML = '';
-
-    projects.released.forEach(p => releasedGrid.appendChild(createCard(p)));
-    projects.development.forEach(p => devGrid.appendChild(createCard(p)));
-  }
-
-  renderProjects();
-const explosion = document.getElementById("logoExplosion");
-
-const logo = document.getElementById("logo");
-
-document.addEventListener("mousemove", e => {
-  const r = logo.getBoundingClientRect();
-  const x = (e.clientX - (r.left + r.width/2)) / r.width;
-  const y = (e.clientY - (r.top + r.height/2)) / r.height;
-
-  const tiltX = y * -12;
-  const tiltY = x * 12;
-
-  logo.style.transform =
-    `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.05)`;
-});
-
-logo.addEventListener("mouseleave", () => {
-  logo.style.transform = "rotateX(0deg) rotateY(0deg)";
-});
-
-
-logo.addEventListener("mouseleave", () => {
-  logo.style.transform = "rotateX(0deg) rotateY(0deg)";
-});
+  const logo = document.getElementById('logo');
+  document.addEventListener('mousemove', e => {
+    const r = logo.getBoundingClientRect();
+    const x = (e.clientX - (r.left + r.width / 2)) / r.width;
+    const y = (e.clientY - (r.top + r.height / 2)) / r.height;
+    logo.style.transform = `rotateX(${y * -12}deg) rotateY(${x * 12}deg) scale(1.05)`;
+  });
+  logo.addEventListener('mouseleave', () => {
+    logo.style.transform = 'rotateX(0deg) rotateY(0deg)';
+  });
 
   let lastX = null, lastY = null, lastTime = null;
-
-  document.addEventListener("mousemove", e => {
+  document.addEventListener('mousemove', e => {
     const now = performance.now();
     let speed = 0;
-
     if (lastX !== null && lastY !== null && lastTime !== null) {
-      const dx = e.clientX - lastX;
-      const dy = e.clientY - lastY;
-      const dt = now - lastTime || 1;
-      speed = Math.hypot(dx, dy) / dt; // px/ms
+      speed = Math.hypot(e.clientX - lastX, e.clientY - lastY) / (now - lastTime || 1);
     }
+    lastX = e.clientX; lastY = e.clientY; lastTime = now;
+    const normSpeed = Math.min(1, speed * 1.8);
 
-    lastX = e.clientX;
-    lastY = e.clientY;
-    lastTime = now;
-
-    const normSpeed = Math.min(1, speed * 1.8); 
-
-    document.querySelectorAll(".card").forEach(card => {
+    document.querySelectorAll('.card').forEach(card => {
       const r = card.getBoundingClientRect();
-      const cx = r.left + r.width / 2;
-      const cy = r.top + r.height / 2;
-      const dist = Math.hypot(e.clientX - cx, e.clientY - cy);
-
-      const light = card.querySelector(".cardLight");
+      const dist = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
+      const light = card.querySelector('.cardLight');
       if (!light) return;
 
       if (dist < 500) {
-        const x = e.clientX - r.left;
-        const y = e.clientY - r.top;
-
-        light.style.left = x + "px";
-        light.style.top = y + "px";
-
-        const base = 0.18;
-        const extra = 0.82 * normSpeed;
-        light.style.opacity = base + extra;
+        light.style.left = (e.clientX - r.left) + 'px';
+        light.style.top = (e.clientY - r.top) + 'px';
+        light.style.opacity = 0.18 + 0.82 * normSpeed;
       } else {
         light.style.opacity = 0;
       }
     });
   });
 
-
-  function toggleLang(){
+  let currentLang = 'ru';
+  function toggleLang() {
     currentLang = currentLang === 'ru' ? 'en' : 'ru';
-
-    document.querySelectorAll('[data-ru]').forEach(e=>{
-      e.textContent = currentLang === 'ru' ? e.dataset.ru : e.dataset.en;
+    document.documentElement.lang = currentLang;
+    document.querySelectorAll('[data-ru]').forEach(el => {
+      el.textContent = currentLang === 'ru' ? el.dataset.ru : el.dataset.en;
     });
-
-    renderProjects();
   }
 </script>
 
 </body>
 </html>
-
-
-
-
